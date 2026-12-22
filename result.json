@@ -1,0 +1,55 @@
+{
+  "current": {
+    "blocks": {
+      "A": {
+        "gate": "Garden",
+        "meters": 200,
+        "served": true
+      },
+      "B": {
+        "gate": "Garden",
+        "meters": 550,
+        "served": true
+      },
+      "C": {
+        "gate": "Garden",
+        "meters": 1090,
+        "served": false
+      },
+      "D": {
+        "gate": null,
+        "meters": null,
+        "served": false
+      }
+    },
+    "served": 350,
+    "coverage": 0.4667
+  },
+  "proposal": {
+    "blocks": {
+      "A": {
+        "gate": "Garden",
+        "meters": 200,
+        "served": true
+      },
+      "B": {
+        "gate": "Garden",
+        "meters": 550,
+        "served": true
+      },
+      "C": {
+        "gate": "Garden",
+        "meters": 430,
+        "served": true
+      },
+      "D": {
+        "gate": null,
+        "meters": null,
+        "served": false
+      }
+    },
+    "served": 650,
+    "coverage": 0.8667
+  },
+  "additional_residents": 300
+}
